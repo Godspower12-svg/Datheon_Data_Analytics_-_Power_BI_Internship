@@ -64,20 +64,19 @@ Customers paying by **electronic check** churn at nearly **3×** the rate of tho
 
 1. **Focus on the first 12 months**  
    Reach out early to **month to month** newcomers (51.94% churn) with simple incentives to move onto a 1-year or 2-year plan before month 12[cite: 2].  
-   *Track:* Year-1 retention & contract upgrade rate.
+
 
 2. **Nudge electronic check users to auto-pay**  
    Offer a small bill credit for **electronic check** payers (45.29% churn) to switch to automatic credit card or bank transfer around (15–17% churn)[cite: 1, 3].  
-   *Track:* Auto-pay adoption & payment-cohort churn.
+
 
 3. **Bundle Tech Support with Fiber optic & $70–$99 plans**  
    Add Tech Support or offer a free trial to close the gap on **Fiber optic** (49.37% churn without support) and protect the peak churn **$70–$99** tier (37.91%)[cite: 3].  
-   *Track:* Support attach rate & Fiber optic churn.
-
+   
 ---
 
 ## Dashboard Pages
-1. **Customer Churn Overview** — Shows the big-picture numbers (total customers, revenue, churn rate, and retention rate) along with simple breakdowns by contract type, payment method, and internet service.
-2. **Customer Cohort & Retention Analysis** — Tracks *when* customers leave by grouping them by tenure, showing the retention curve, churn by contract length, and how average monthly bills change over time.
-3. **Churn Drivers & Risk Segmentation** — Digs into *who* is most likely to leave by comparing monthly charge tiers, internet service with vs. without Tech Support, and payment method combined with contract type.
+1. **Customer Churn Overview** — Shows the big-picture numbers (total customers, revenue, churn rate, and retention rate) along with simple breakdowns by contract type, payment method, and internet service.![Customer Churn Overview](Customer-Churn-Overview.png)
+2. **Customer Cohort & Retention Analysis** — Tracks *when* customers leave by grouping them by tenure, showing the retention curve, churn by contract length, and how average monthly bills change over time. ![Customer Cohort Retention](Customer-Cohort-Retention.png)
+3. **Churn Drivers & Risk Segmentation** — Digs into *who* is most likely to leave by comparing monthly charge tiers, internet service with vs. without Tech Support, and payment method combined with contract type. ![Churn Drivers & Risk Segmentation](Churn-Drivers.png)
 ```[cite: 1, 2, 3]
