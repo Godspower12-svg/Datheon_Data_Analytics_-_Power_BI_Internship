@@ -11,7 +11,7 @@
 ## The Problem
 Overall churn sits at **26.54%** (1.87K lost vs. 5.17K retained)[cite: 1]. On the surface that looks like a company wide issue, but the data shows it is heavily concentrated in a few specific groups.
 
-I broke the dataset down by **tenure (contract vintage)**, **payment method**, **monthly charges**, and **support services** to find out where customers are leaving and what can be done to keep them.
+I broke the dataset down by **tenure (contract vintage)**, **payment method**, **monthly charges**, and **support services** to find out why customers are leaving and what can be done to keep them.
 
 ---
 
