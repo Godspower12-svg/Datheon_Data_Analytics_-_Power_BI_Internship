@@ -4,7 +4,9 @@
 **Dataset:** IBM Telco Customer Churn (7,043 customers | €456.12K revenue)  
 **Deliverable:** 3 page interactive retention dashboard  
 
----
+![Customer Churn Overview](Customer-Churn-Overview.png)
+![Customer Cohort Retention](Customer-Cohort-Retention.png)
+![Churn Drivers & Risk Segmentation](Churn-Drivers.png)
 
 ## The Problem
 Overall churn sits at **26.54%** (1.87K lost vs. 5.17K retained)[cite: 1]. On the surface that looks like a company wide issue, but the data shows it is heavily concentrated in a few specific groups.
