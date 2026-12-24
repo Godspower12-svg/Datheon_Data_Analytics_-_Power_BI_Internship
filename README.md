@@ -5,7 +5,9 @@
 **Deliverable:** 3 page interactive retention dashboard  
 
 ![Customer Churn Overview](Customer-Churn-Overview.png)
+
 ![Customer Cohort Retention](Customer-Cohort-Retention.png)
+
 ![Churn Drivers & Risk Segmentation](Churn-Drivers.png)
 
 ## The Problem
